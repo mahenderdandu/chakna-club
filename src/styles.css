@@ -349,6 +349,18 @@ img { max-width: 100%; }
 .receipt li { display: flex; justify-content: space-between; gap: 10px; }
 .mono { font-family: var(--mono); }
 
+/* ---------- Site footer (always visible) ---------- */
+:root { --footer-h: 44px; }
+.app { padding-bottom: var(--footer-h); }
+.site-footer {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  height: var(--footer-h); display: grid; place-items: center;
+  background: var(--ink); color: var(--paper); font-weight: 600; font-size: 0.9rem;
+  border-top: var(--border);
+}
+.pay-bar { bottom: var(--footer-h); }
+.toast { bottom: calc(var(--footer-h) + 16px); }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition: none !important; }
 }
