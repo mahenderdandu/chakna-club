@@ -43,4 +43,4 @@ Every input has a label, errors are linked with `aria-describedby`, the bag coun
 
 ## How I built it
 
-_(Edit this to say honestly how you worked, for example which parts you used an AI assistant for and what you changed after reviewing it.)_
+See [How AI was used](README.md#how-ai-was-used) in the README.

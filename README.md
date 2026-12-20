@@ -64,6 +64,20 @@ All of these live in `src/lib/pricing.ts` and are covered by tests.
 - Pay by UPI with `fail@upi` to see the failure and retry path.
 - Refresh on any screen, including success: nothing is lost.
 
+## How AI was used
+
+AI tools were allowed for this assignment, so here is exactly where I used them.
+
+**Where AI helped**
+- Turning the brief into a build plan and a list of pricing rules to decide on.
+- Writing the first version of the code: the components, pages, stores, styles and the unit tests.
+- Running the flow in a headless browser at 360px and 1440px to catch layout bugs, and drafting this README and the write-up.
+
+**My part**
+- _Fill this in with what you did yourself, for example: chose the store theme and pricing rules, reviewed every file, ran and tested the app locally, and the changes you made after reviewing._
+
+I've read every file and can explain each line, especially `src/lib/pricing.ts` and `src/lib/validators.ts`.
+
 ## Screenshots
 
 | Screen | Mobile (360px) | Desktop (1440px) |
