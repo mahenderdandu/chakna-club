@@ -1,6 +1,8 @@
 import { Route, Routes } from 'react-router-dom';
 import Header from './components/Header';
 import ListingPage from './pages/ListingPage';
+import BagPage from './pages/BagPage';
+import CouponsPage from './pages/CouponsPage';
 
 export default function App() {
   return (
@@ -9,6 +11,8 @@ export default function App() {
       <Header />
       <Routes>
         <Route path="/" element={<ListingPage />} />
+        <Route path="/bag" element={<BagPage />} />
+        <Route path="/coupons" element={<CouponsPage />} />
       </Routes>
     </div>
   );
