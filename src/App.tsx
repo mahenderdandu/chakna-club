@@ -1,3 +1,15 @@
+import { Route, Routes } from 'react-router-dom';
+import Header from './components/Header';
+import ListingPage from './pages/ListingPage';
+
 export default function App() {
-  return <h1>Chakna Club</h1>;
+  return (
+    <div className="app">
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Header />
+      <Routes>
+        <Route path="/" element={<ListingPage />} />
+      </Routes>
+    </div>
+  );
 }
