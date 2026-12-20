@@ -1,8 +1,10 @@
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import Header from './components/Header';
 import ListingPage from './pages/ListingPage';
 import BagPage from './pages/BagPage';
 import CouponsPage from './pages/CouponsPage';
+import CheckoutPage from './pages/CheckoutPage';
+import SuccessPage from './pages/SuccessPage';
 
 export default function App() {
   return (
@@ -13,6 +15,9 @@ export default function App() {
         <Route path="/" element={<ListingPage />} />
         <Route path="/bag" element={<BagPage />} />
         <Route path="/coupons" element={<CouponsPage />} />
+        <Route path="/checkout" element={<CheckoutPage />} />
+        <Route path="/success" element={<SuccessPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </div>
   );
