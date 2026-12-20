@@ -16,7 +16,7 @@ npm test         # unit tests for pricing and validators
 npm run build    # type-check + production build into dist/
 ```
 
-Needs Node 20 or newer.
+Needs Node 22.12 or newer.
 
 ## Stack and why
 
