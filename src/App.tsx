@@ -19,6 +19,7 @@ export default function App() {
         <Route path="/success" element={<SuccessPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <footer className="site-footer">Made with ❤️ by Mahender</footer>
     </div>
   );
 }
