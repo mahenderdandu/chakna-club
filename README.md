@@ -3,7 +3,7 @@
 A five-screen shopping flow for an imaginary Indian snack shop: **listing → bag → coupons → checkout → success**.
 Built for the Quickeee Software Development Intern assignment.
 
-- **Live:** _add the Vercel link here_
+- **Live:** https://chakna-club-g89w.vercel.app
 - **Video:** _add the link here_
 - **Write-up:** [WRITEUP.md](WRITEUP.md)
 
