@@ -48,3 +48,11 @@ describe('cards', () => {
     expect(isValidExpiry('13/27', now)).toBe(false);
   });
 });
+
+describe('README test cards', () => {
+  it('are all valid', () => {
+    for (const n of ['4111 1111 1111 1111', '5555 5555 5555 4444', '6074 8200 0000 0009']) {
+      expect(isValidCardNumber(n)).toBe(true);
+    }
+  });
+});
