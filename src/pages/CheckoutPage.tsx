@@ -15,11 +15,12 @@ export default function CheckoutPage() {
   const { totals, coupon } = useTotals();
   const { addresses, selectedAddressId, saveOrder } = useCheckout();
   const [payment, setPayment] = useState<PaymentState>(initialPayment);
-  const [status, setStatus] = useState<'idle' | 'processing' | 'failed'>('idle');
+  const [status, setStatus] = useState<'idle' | 'processing' | 'failed' | 'done'>('idle');
 
-  if (items.length === 0) return <Navigate to="/bag" replace />;
+  // Nothing to pay for. ('done' means we just emptied the bag ourselves and are leaving for /success.)
+  if (items.length === 0 && status !== 'done') return <Navigate to="/bag" replace />;
 
-  const canPay = isPaymentValid(payment, totals.payable) && status !== 'processing';
+  const canPay = isPaymentValid(payment, totals.payable) && status !== 'processing' && status !== 'done';
 
   function pay() {
     if (!canPay) return; // blocks double taps: the second tap sees status 'processing'
@@ -46,9 +47,10 @@ export default function CheckoutPage() {
         address: addresses.find((a) => a.id === selectedAddressId) ?? addresses[0],
         deliveryBy: deliveryBy.toISOString(),
       };
+      setStatus('done');
       saveOrder(order); // stored, so a refresh on the success page still works
+      clear(); // empty the bag now, so going back can't pay for the same order twice
       navigate('/success', { replace: true });
-      clear();
     }, 1800);
   }
 

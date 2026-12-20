@@ -12,7 +12,7 @@ export default function SuccessPage() {
   return (
     <main className="page" id="main">
       <div className="success">
-        <svg className="check" viewBox="0 0 100 100" aria-hidden="true">
+        <svg className="check" width="120" height="120" viewBox="0 0 100 100" aria-hidden="true">
           <circle cx="50" cy="50" r="45" />
           <path d="M30 52 L44 66 L71 37" />
         </svg>

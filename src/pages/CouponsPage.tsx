@@ -87,7 +87,7 @@ export default function CouponsPage() {
           <input
             value={code}
             onChange={(e) => { setCode(e.target.value); setError(''); }}
-            placeholder="e.g. CHAI100"
+            placeholder="CHAI100"
             aria-invalid={error !== ''}
             aria-describedby="coupon-error"
             autoComplete="off"
